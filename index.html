@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CoffeeTime Pro</title>
+<link rel="stylesheet" href="coffee.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <div class="container">
+    <h1 class="logo">CoffeeTime</h1>
+    <nav id="nav">
+      <a href="#menu">Menu</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+    <button class="btn" id="orderBtn">Order Now</button>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero reveal">
+  <div class="hero-content">
+    <h2>Experience Coffee Like Never Before</h2>
+    <p>Crafted with passion, served with love. Every sip tells a story.</p>
+    <button class="btn">Explore Menu</button>
+  </div>
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=600&q=80" alt="Coffee cup">
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="section reveal">
+  <h2>Our Specialties</h2>
+  <div class="menu-gallery">
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=400&q=80" alt="Espresso">
+      <h3>Espresso</h3>
+      <p>Strong, rich, aromatic shot to kickstart your day.</p>
+    </div>
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1560807707-8cc77767d783?auto=format&fit=crop&w=400&q=80" alt="Latte">
+      <h3>Latte</h3>
+      <p>Creamy perfection with a touch of art on top.</p>
+    </div>
+    <div class="menu-card">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" alt="Cappuccino">
+      <h3>Cappuccino</h3>
+      <p>Foamy delight, balanced espresso and milk blend.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="section reveal">
+  <h2>Pricing Plans</h2>
+  <div class="pricing-cards">
+    <div class="price-card">
+      <h3>Small</h3>
+      <p>$3</p>
+    </div>
+    <div class="price-card best-value">
+      <h3>Medium</h3>
+      <p>$4</p>
+      <span class="badge">Best Value</span>
+    </div>
+    <div class="price-card">
+      <h3>Large</h3>
+      <p>$5</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section reveal">
+  <div class="contact-left">
+    <h2>Contact & Visit Us</h2>
+    <p>Order online or visit our cafe. Enjoy a cozy atmosphere with every cup.</p>
+  </div>
+  <div class="contact-right">
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <span class="close" id="closeModal">&times;</span>
+    <h3>Order Coffee Now</h3>
+    <p>Freshly brewed, fast delivery, and premium quality guaranteed.</p>
+  </div>
+</div>
+
+<footer>
+  © 2026 CoffeeTime. All rights reserved.
+</footer>
+
+<script src="coffee.js"></script>
+</body>
+</html>
